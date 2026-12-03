@@ -16,6 +16,7 @@
       kitty
       zsh
       terminal
+      terminal-clipboard
     ];
   };
 
